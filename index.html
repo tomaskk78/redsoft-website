@@ -1,67 +1,224 @@
-
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Red Soft s.r.o.</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            color: #333;
-            background-color: #f9f9f9;
-        }
-        header {
-            background-color: #b30000;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        .section {
-            padding: 40px 20px;
-            text-align: center;
-        }
-        .highlight {
-            font-size: 1.5em;
-            font-weight: bold;
-            color: #b30000;
-        }
-        footer {
-            background-color: #eee;
-            padding: 20px;
-            text-align: center;
-        }
-        a {
-            color: #b30000;
-            text-decoration: none;
-        }
-        .logo {
-            max-width: 300px;
-            margin-bottom: 20px;
-        }
-    </style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Red Soft s.r.o.</title>
+	<meta name="description" content="Vyvíjíme, propojujeme a provozujeme aplikace pro střední a velké firmy. A mluvíme o nich otevřeně, i kdybyste si pak vybrali někoho, kdo na všechno kývne.">
+	<link rel="canonical" href="https://redsoft.team/">
+	<meta property="og:site_name" content="Red Soft s.r.o.">
+	<meta property="og:title" content="Řekneme vám i to, co slyšet nechcete.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://redsoft.team/">
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="preload" href="schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="web.css?v=1798568474">
+	<script src="web.js?v=1798563206" defer></script>
 </head>
 <body>
-    <header>
-        <img src="logo.jpg" alt="Red Soft logo" class="logo">
-        <h1>Red Soft s.r.o.</h1>
-    </header>
-    <section class="section">
-        <h2>Služby</h2>
-        <p class="highlight">Opravdová řešení pro opravdové firmy</p>
-        <p>Žádný klient pro nás není malý. Přinášíme klientům radost a užitek – jsme pro své klienty dlouhodobý business partner.</p>
-        <p>Přinášíme do našich IT řešení znalosti, specifické know-how a zkušenosti seniorů z různých odvětví.</p>
-        <p>Díky tomu umíme za příjemné peníze realizovat skvělá řešení, která jsou smysluplná, lehce spravovatelná a udržitelná.</p>
-        <p>Dodáváme v termínu i profi kvalitě.</p>
-    </section>
-    <section class="section" style="background-color: #eee;">
-        <h2>Kontakt</h2>
-        <p>🏢 Průmyslová 1306/7, 102 00 Praha 10</p>
-        <p>✉️ <a href="mailto:info@redsoft.team">info@redsoft.team</a></p>
-    </section>
-    <footer>
-        &copy; 2025 Red Soft s.r.o. Všechna práva vyhrazena.
-    </footer>
+<a class="skip" href="#obsah">Přejít na obsah</a>
+<header class="top">
+	<div class="wrap">
+		<a href="index.html" class="logo"><img src="logo.svg" alt="Red Soft, úvodní stránka" width="150" height="45"></a>
+		<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+		<nav id="menu" aria-label="Hlavní menu">
+			<a
+				href="sluzby.html" >Služby</a>
+			<a
+				href="reference.html" >Reference</a>
+			<a
+				href="o-nas.html" >O nás</a>
+			<a
+				href="blog.html" >Blog</a>
+			<a
+				href="kontakt.html" >Kontakt</a>
+			<a class="button" href="kontakt.html#poptavka">Poptat projekt</a>
+		</nav>
+	</div>
+</header>
+<main id="obsah">
+<section class="hero">
+	<div class="wrap">
+		<div class="hero-say">
+			<h1>Řekneme vám i to, co slyšet nechcete.</h1>
+			<p>Vyvíjíme, propojujeme a provozujeme aplikace pro střední a velké firmy. A mluvíme o nich otevřeně, i kdybyste si pak vybrali někoho, kdo na všechno kývne.</p>
+			<a class="button invert" href="#poptavka">Poptat projekt</a>
+		</div>
+		<div class="ask">
+			<h2>Zeptejte se nás třeba na tohle</h2>
+			<details name="otazky" open>
+				<summary>Stihneme to do konce měsíce?</summary>
+				<p>Nejdřív chceme vědět, co přesně má být hotové. Když termín nevychází, řekneme to před podpisem, ne týden před spuštěním.</p>
+			</details>
+			<details name="otazky">
+				<summary>Přidáte nám do toho umělou inteligenci?</summary>
+				<p>Přidáme, pokud ušetří práci. Když to samé zvládne jednoduché pravidlo za zlomek ceny, navrhneme pravidlo.</p>
+			</details>
+			<details name="otazky">
+				<summary>Musíme starý systém celý přepsat?</summary>
+				<p>Často ne. Nejdřív se podíváme, co v něm funguje. Přepisovat má smysl jen to, co vás opravdu brzdí.</p>
+			</details>
+			<details name="otazky">
+				<summary>Kolik to bude stát?</summary>
+				<p>Číslo od boku vám nedáme, protože by neplatilo. Nejdřív si ujasníme rozsah, pak dostanete odhad i s tím, co ho může změnit.</p>
+			</details>
+		</div>
+	</div>
+</section>
+
+<section class="wrap split band">
+	<div>
+		<h2>S čím vám pomůžeme</h2>
+		<p>Můžete si vybrat jednu službu, nebo nám svěřit aplikaci od zadání až po každodenní provoz.</p>
+	</div>
+	<ul class="services">
+		<li>
+			<a href="sluzby-vyvoj-aplikaci-na-miru.html">
+				<img src="aplikace.svg" alt="" width="160" height="120" loading="lazy">
+				<div>
+					<h3>Vývoj aplikací na míru</h3>
+					<p>Aplikace postavená podle toho, jak vaše firma skutečně pracuje. Od prvního zadání po spuštění.</p>
+				</div>
+			</a>
+		</li>
+		<li>
+			<a href="sluzby-systemova-integrace.html">
+				<img src="integrace.svg" alt="" width="160" height="120" loading="lazy">
+				<div>
+					<h3>Systémová integrace</h3>
+					<p>Propojíme systémy, které spolu dnes nemluví, aby data nikdo nemusel přepisovat ručně.</p>
+				</div>
+			</a>
+		</li>
+		<li>
+			<a href="sluzby-umela-inteligence.html">
+				<img src="ai.svg" alt="" width="160" height="120" loading="lazy">
+				<div>
+					<h3>Umělá inteligence ve firmě</h3>
+					<p>Najdeme místa, kde AI ušetří lidem práci, a zapojíme ji do systémů, které už používáte.</p>
+				</div>
+			</a>
+		</li>
+		<li>
+			<a href="sluzby-provoz-a-podpora-aplikaci.html">
+				<img src="provoz.svg" alt="" width="160" height="120" loading="lazy">
+				<div>
+					<h3>Provoz a podpora aplikací</h3>
+					<p>Staráme se o to, aby aplikace běžely, a postupně je zlepšujeme. I když je stavěl někdo jiný.</p>
+				</div>
+			</a>
+		</li>
+		<li>
+			<a href="sluzby-rizeni-projektu-a-procesu.html">
+				<img src="rizeni.svg" alt="" width="160" height="120" loading="lazy">
+				<div>
+					<h3>Řízení projektů a nastavení procesů</h3>
+					<p>Povedeme váš IT projekt a nastavíme, jak se u vás rozhoduje, vyvíjí a provozuje.</p>
+				</div>
+			</a>
+		</li>
+		<li>
+			<a href="sluzby-it-specialiste-do-tymu.html">
+				<img src="specialiste.svg" alt="" width="160" height="120" loading="lazy">
+				<div>
+					<h3>IT specialisté do vašeho týmu</h3>
+					<p>Vývojáři a projekťáci, kteří se zapojí do vašeho týmu a pracují podle vašich pravidel.</p>
+				</div>
+			</a>
+		</li>
+	</ul>
+</section>
+
+<section class="dark">
+	<div class="wrap band">
+		<h2>Na čem jsme pracovali</h2>
+		<ul class="clients">
+			<li>
+				<h3>Pojišťovna</h3>
+				<p><strong>Kalkulačky pro sjednání pojištění a hlášení škod</strong><br>Vyvíjíme aplikace, ve kterých pojištění sjednávají klienti i lidé z pojišťovny, a staráme se o jejich podporu.</p>
+			</li>
+			<li>
+				<h3>Mezinárodní logistická firma</h3>
+				<p><strong>Integrační platforma pro zákazníky po celém světě</strong><br>Dodali jsme vývojáře a projektové řízení pro vývoj platformy, která firmu propojila s jejími zákazníky po celém světě.</p>
+			</li>
+			<li>
+				<h3>Energetická společnost</h3>
+				<p><strong>Nový portál pro zákazníky</strong><br>Řídili jsme projekt nového zákaznického portálu.</p>
+			</li>
+			<li>
+				<h3>Pojištění lodí</h3>
+				<p><strong>Aplikace na míru</strong><br>Vyvinuli jsme aplikaci pro pojištění lodí.</p>
+			</li>
+		</ul>
+		<p class="more"><a href="reference.html">Všechny reference</a></p>
+	</div>
+</section>
+
+<section class="wrap split band">
+	<h2>Zarputilí vývojáři a projekťáci</h2>
+	<div class="lead">
+		<p>Svou práci máme rádi a propracovali jsme se k ní sami. Zkušenosti nemáme ze školení, ale ze skutečných projektů, které musely fungovat.</p>
+		<p><a href="o-nas.html">Jak pracujeme</a></p>
+	</div>
+</section>
+
+<section class="wrap split band ruled">
+	<div>
+		<h2>Z blogu</h2>
+		<p><a href="blog.html">Všechny články</a></p>
+	</div>
+	<ul class="articles">
+		<li>
+			<a href="blog-zmena-dodavatele-aplikace-co-si-vyzadat.html">
+				<h3>Měníte dodavatele aplikace? Tohle si vyžádejte při předání</h3>
+				<p>Převzít cizí aplikaci jde. Jestli to potrvá dny, nebo měsíce, rozhoduje hlavně to, co dostanete od předchozího dodavatele.</p>
+				<time datetime="2026-12-29">29. 12. 2026</time>
+			</a>
+		</li>
+		<li>
+			<a href="blog-pet-otazek-nez-poptate-aplikaci-na-miru.html">
+				<h3>Pět otázek, které si položte, než poptáte aplikaci na míru</h3>
+				<p>Odpovědi vám ušetří první schůzku a dodavateli hádání. A někdy z nich vyjde, že novou aplikaci vůbec nepotřebujete.</p>
+				<time datetime="2026-12-29">29. 12. 2026</time>
+			</a>
+		</li>
+	</ul>
+</section>
+
+	<section class="inquiry" id="poptavka">
+		<div class="wrap split">
+			<div>
+				<h2>Napište, co potřebujete vyřešit</h2>
+				<p>Stačí pár vět. Ozveme se s otázkami, a když pro vás nejsme ti praví, řekneme to rovnou.</p>
+			</div>
+			<div class="write">
+				<p>Do e-mailu napište hlavně:</p>
+				<ul>
+					<li>co potřebujete vyřešit a kdo to bude používat</li>
+					<li>do kdy to potřebujete</li>
+					<li>jméno, firmu a telefon, ať se můžeme ozvat</li>
+				</ul>
+				<p><a class="button" href="mailto:info@redsoft.team?subject=Popt%C3%A1vka%20z%20webu&amp;body=Dobr%C3%BD%20den%2C%0D%0A%0D%0ACo%20pot%C5%99ebujeme%20vy%C5%99e%C5%A1it%3A%0D%0A%0D%0ADo%20kdy%3A%0D%0A%0D%0AFirma%2C%20jm%C3%A9no%20a%20telefon%3A%0D%0A">Napsat e-mail</a></p>
+				<p>Neotevřel se vám? Napište na <strong>info@redsoft.team</strong>.</p>
+			</div>
+		</div>
+	</section>
+</main>
+<footer class="bottom">
+	<div class="wrap">
+		<img src="logo-white.svg" alt="Red Soft" width="180" height="54" loading="lazy">
+		<address>
+			<strong>Red Soft s.r.o.</strong><br>
+			Průmyslová 1306/7, 102 00 Praha 10<br>
+			IČO 06547770, DIČ CZ06547770<br>
+			Městský soud v Praze, oddíl C, vložka 284075
+		</address>
+		<p>
+			<a href="mailto:info@redsoft.team">info@redsoft.team</a><br>
+
+			<a href="ochrana-osobnich-udaju.html">Ochrana osobních údajů</a>
+		</p>
+	</div>
+</footer>
 </body>
 </html>
